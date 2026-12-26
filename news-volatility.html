@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>News Volatility Warning for MT5 | Risk Before Edge</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2302192b'/%3E%3Cg fill='%231aa82a'%3E%3Crect x='5' y='10' width='4' height='9'/%3E%3Crect x='11' y='14' width='4' height='6'/%3E%3Crect x='17' y='9' width='4' height='9'/%3E%3Crect x='23' y='5' width='4' height='12'/%3E%3C/g%3E%3C/svg%3E">
-<meta name="description" content="An MT5 indicator that forecasts the size of the next hour's range and warns before NFP, CPI and FOMC. Tested out-of-sample against ATR. Available now, $19 early-access price.">
+<meta name="description" content="An MT5 indicator that forecasts the size of the next hour's range and warns before NFP, CPI and FOMC. Tested out-of-sample against ATR.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="ATR said ~12 pips. NFP moved 43.">
-<meta property="og:description" content="News Volatility Warning for MT5, $19. Tested out-of-sample against the free alternatives.">
+<meta property="og:description" content="News Volatility Warning for MT5. Tested out-of-sample against the free alternatives.">
 <meta property="og:url" content="https://smatyi111.github.io/riskbeforeedge/news-volatility.html">
 <meta property="og:image" content="https://smatyi111.github.io/riskbeforeedge/assets/newsvol-nfp.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -47,10 +47,10 @@
       and warns you before scheduled releases: NFP, CPI, FOMC and central-bank decisions. So your stop and lot size
       fit the hour you are actually trading.</p>
     <div class="cta-row">
-      <a class="btn btn-green" href="https://stvert.gumroad.com/l/apxtt-news-volatility" data-goatcounter-click="gumroad-newsvol" rel="noopener">Get it &middot; $19</a>
+      <span class="btn btn-ghost">Not on sale right now</span>
       <a class="btn btn-ghost" href="#how" data-goatcounter-click="cta-how-we-test">How we test it</a>
     </div>
-    <p class="fine">Size, not direction &middot; next hour only &middot; v1.02 &middot; public live log since 19 Oct 2026 (provisional)</p>
+    <p class="fine">Size, not direction &middot; next hour only &middot; v1.02 &middot; public live log since 19 Oct 2026</p>
   </div>
   <figure class="rp" id="nfp-replay" data-src="assets/nfp-replay.json">
     <div class="rp-head">
@@ -80,7 +80,7 @@
       <p class="pl-3">Next hour 11:00: ~15.1 pips   (usual ~12.3)</p>
       <p class="pl-4 red">NFP in 5h 30m - expect ~53 pips (usual hour: ~18 pips, ATR(14) says ~11)</p>
       <p class="pl-5">   hour after: ~16 pips   (event at 2026.10.02 15:30 chart time)</p>
-      <p class="pl-s">Model FULL (factor pairs 27/27) | events: event file (ends 2026-12)</p>
+      <p class="pl-s">Model FULL (factor pairs 27/27) | events: built-in event list to 2027.12.30</p>
       <p class="pl-s">Clock: server = NY+7 (forced)</p>
       <p class="pl-s">Size, not direction. Prototype. Hours after the current one use the latest data (approx.).</p>
       <div class="pl-hist" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
@@ -175,7 +175,7 @@
       <li>It forecasts the <strong>size</strong> of the move, never its direction. It is not a signal.</li>
       <li>Next hour only. It is no better than ATR for tomorrow's range, so we do not claim that.</li>
       <li>Back-tested on one broker's data; your broker's ranges may differ. Past accuracy does not guarantee future accuracy.</li>
-      <li>Prototype. The public live track record starts on 19 October 2026 (below); until it has run for a while, every number above is from back-data. Not financial advice.</li>
+      <li>Prototype. Every number above is from back-data; the public live track record since 19 October 2026 is below. Not financial advice.</li>
     </ul>
   </details>
   </div>
@@ -188,17 +188,20 @@
       a public script commits the forecast for the next hour on 7 major pairs to GitHub <em>before the hour starts</em>,
       next to the two free yardsticks (ATR(14) and the 20-day same-hour average). After the hour, the actual range is
       added and scored. The rules were fixed and published in advance, and the results are published whatever they show.</p>
-    <h3>Next big tests (times UTC)</h3>
+    <h3>Next big tests, January and February 2027 (times UTC)</h3>
     <div class="table-wrap">
       <table class="compare live-table">
         <thead><tr><th scope="col">Date</th><th scope="col">Event</th><th scope="col">Hour scored</th></tr></thead>
         <tbody>
-          <tr><td>Wed 28 Oct</td><td>Bank of Canada</td><td>13:00-14:00</td></tr>
-          <tr><td>Wed 28 Oct</td><td>Fed (FOMC)</td><td>18:00-19:00</td></tr>
-          <tr><td>Thu 29 Oct</td><td>ECB</td><td>13:00-14:00</td></tr>
-          <tr><td>Fri 30 Oct</td><td>Bank of Japan (time varies)</td><td>night, ~02:00-04:00</td></tr>
-          <tr><td>Fri 6 Nov</td><td>US jobs report (NFP)</td><td>13:00-14:00</td></tr>
-          <tr><td>Tue 10 Nov</td><td>US CPI</td><td>13:00-14:00</td></tr>
+          <tr><td>Tue 5 Jan 2027</td><td>US ISM manufacturing</td><td>15:00-16:00</td></tr>
+          <tr><td>Fri 8 Jan 2027</td><td>US jobs report (NFP)</td><td>13:00-14:00</td></tr>
+          <tr><td>Wed 13 Jan 2027</td><td>US CPI</td><td>13:00-14:00</td></tr>
+          <tr><td>Fri 22 Jan 2027</td><td>Bank of Japan (time varies)</td><td>night, ~02:00-04:00</td></tr>
+          <tr><td>Wed 27 Jan 2027</td><td>Bank of Canada</td><td>14:00-15:00</td></tr>
+          <tr><td>Wed 27 Jan 2027</td><td>Fed (FOMC)</td><td>19:00-20:00</td></tr>
+          <tr><td>Thu 4 Feb 2027</td><td>Bank of England</td><td>12:00-13:00</td></tr>
+          <tr><td>Thu 4 Feb 2027</td><td>ECB</td><td>13:00-14:00</td></tr>
+          <tr><td>Fri 5 Feb 2027</td><td>US jobs report (NFP)</td><td>13:00-14:00</td></tr>
         </tbody>
       </table>
     </div>
@@ -234,16 +237,15 @@
 
 <section id="buy" class="section">
   <div class="wrap narrow" style="text-align:center">
-    <h2>Get it</h2>
-    <p>MT5 indicator (.ex5) for 7 USD majors, $19 early-access price. Free updates of the event list and model.</p>
-    <p><a class="btn btn-green" href="https://stvert.gumroad.com/l/apxtt-news-volatility" data-goatcounter-click="gumroad-newsvol" rel="noopener">Get it &middot; $19</a></p>
+    <h2>Availability</h2>
+    <p>MT5 indicator (.ex5) for 7 USD majors. Not on sale right now. The public live log keeps running.</p>
   </div>
 </section>
 </main>
 
 <footer class="footer">
   <div class="wrap footer-inner">
-    <span>&copy; 2026 Risk Before Edge &middot; M&aacute;ty&aacute;s Stverteczky, Hungary</span>
+    <span>&copy; 2026-2027 Risk Before Edge &middot; M&aacute;ty&aacute;s Stverteczky, Hungary</span>
     <span class="social">
       <a href="privacy.html">Privacy</a>
     </span>
@@ -291,7 +293,7 @@
     var p = d.primary_running;
     document.getElementById("live-read").innerHTML = p ? ("Running comparison with the best free tool (" + (p.best_free_baseline === "atr" ? "ATR(14)" : "same-hour average") +
       "): error ratio " + f3(p.mse_ratio) + ", Diebold-Mariano t = " + (ok(p.hac_t) ? Number(p.hac_t).toFixed(2) : "&ndash;") +
-      ". Provisional until the first formal read on 14 December 2026.") : "First formal read on 14 December 2026.";
+      ". The formal read of 14 December 2026 is in the repository (READ_2026-12-14.md).") : "The formal read of 14 December 2026 is in the repository (READ_2026-12-14.md).";
     var sel = document.getElementById("live-pair"), pairs = d.pairs || ["EURUSD"];
     sel.innerHTML = pairs.map(function (x) { return "<option>" + x + "</option>"; }).join("");
     function last() {
@@ -307,7 +309,7 @@
     sel.onchange = last; last();
     body.hidden = false;
   }).catch(function () {
-    st.innerHTML = "<strong>Starts Monday 19 October 2026.</strong> The scoreboard could not be loaded just now; the repository link below has the full log.";
+    st.innerHTML = "<strong>Running since 19 October 2026.</strong> The scoreboard could not be loaded just now; the repository link below has the full log.";
   });
 })();
 </script>
